@@ -12,3 +12,6 @@ __pycache__/
 
 # docker/postgres data
 pgdata/
+
+#local data files
+data/
